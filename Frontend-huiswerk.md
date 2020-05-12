@@ -1,5 +1,7 @@
 # Eloquent javascript chapter 13
 
+Dit zijn aantekeningen van de dingen waarbij ik dacht dit is handig om te onthouden OF waarvan ik dacht, dit snap ik niet en moet ik nog eens over lezen.
+
 "HTTP = Hyptertext Transfer Protocol
 HTTP treats the network as a streamlike device into which you can put bits and have them arrive at the correct destination in the correct order.
 
@@ -9,6 +11,8 @@ The connecting computer = client"
 JavaScript and the Browser :: Eloquent JavaScript. (z.d.). Geraadpleegd op 12 mei 2020, van https://eloquentjavascript.net/13_browser.html
 
 # Eloquent javascript chapter 14
+
+Dit zijn aantekeningen van de dingen waarbij ik dacht dit is handig om te onthouden OF waarvan ik dacht, dit snap ik niet en moet ik nog eens over lezen.
 
 "We call a data structure a _tree_ when it has a branching structure, has no cycles, and has a single, well defined root."
 
