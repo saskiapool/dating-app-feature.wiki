@@ -1,1 +1,2 @@
-.
+# Prototype 1 feature: HTML/CSS 
+De code hiervan staat in een zip mapje op mijn repo, genaamd dating-app-feature.zip Klik [hier](https://github.com/saskiapool/dating-app-feature) om daar naar toe te gaan.
