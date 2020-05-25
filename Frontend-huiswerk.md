@@ -18,7 +18,7 @@ Dit zijn aantekeningen van de dingen waarbij ik dacht dit is handig om te onthou
 
 The Document Object Model :: Eloquent JavaScript. (z.d.). Geraadpleegd op 12 mei 2020, van https://eloquentjavascript.net/14_dom.html
 
-# codeplan
+# Codeplan
 
 ### HTML
 [Klik hier om te bekijken](https://drive.google.com/file/d/1hyXH7vVabROiDXW87KVgDpjrQmAp12NB/view?usp=sharing)
