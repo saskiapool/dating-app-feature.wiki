@@ -77,3 +77,13 @@ Input types:
 Select files contain options. 
 
 `localStorage` object can be used to store data in a way that survives page reloads.
+
+# Hoisting and closures research
+
+"Hoisting is the default behavior of moving all the declarations at the top of the scope before code execution...It allows us to call functions before even writing them." - Siddharth Pandey in Javascript | Hoisting
+
+All Javascript variables belong to a local or global scope. When using closures, you can make those global variables local. You can do this by putting a variable you are using inside a function, instead of outside the function. 
+
+Pandey, S. (2020, 8 januari). JavaScript | Hoisting. Geraadpleegd op 25 mei 2020, van https://www.geeksforgeeks.org/javascript-hoisting/
+
+w3schools. (z.d.). JavaScript Function Closures. Geraadpleegd op 25 mei 2020, van https://www.w3schools.com/js/js_function_closures.asp
